@@ -1,0 +1,17 @@
+# Secrets: never commit API keys or credentials.
+# Keep real values only in a local .env file or in the platform's
+# private environment variables / GitHub Secrets.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+credentials.json
+service-account*.json
+.secrets/
